@@ -1,0 +1,52 @@
+name: IncrementalWordPoker
+options:
+  bundleIdPrefix: com.brandon
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.1.0"
+    CURRENT_PROJECT_VERSION: "2"
+    CODE_SIGN_STYLE: Automatic
+packages:
+  IWPEngine:
+    path: .
+  GoogleMobileAds:
+    url: https://github.com/googleads/swift-package-manager-google-mobile-ads.git
+    from: 13.0.0
+targets:
+  IncrementalWordPoker:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: IncrementalWordPoker
+    dependencies:
+      - package: IWPEngine
+        product: IWPEngine
+      - package: IWPEngine
+        product: IWPAdPolicy
+      - package: GoogleMobileAds
+        product: GoogleMobileAds
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.brandon.incrementalwordpoker
+        PRODUCT_NAME: IncrementalWordPoker
+        INFOPLIST_FILE: IncrementalWordPoker/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ENABLE_PREVIEWS: YES
+schemes:
+  IncrementalWordPoker:
+    build:
+      targets:
+        IncrementalWordPoker: all
+    run:
+      config: Debug
+    archive:
+      config: Release
