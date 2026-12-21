@@ -1,0 +1,392 @@
+{
+  "version": "0.2-proposed",
+  "note": "v2 after Brandon's first playtest (Dec 20, 2026): min 2 vowels per hand, lower draw weight for Q, X, Z and lightly for J, K, V, W, and all upgrade costs and ante targets raised 10%. All numbers are proposed starting values for playtesting.",
+  "deck": {
+    "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "copiesPerLetter": 2,
+    "colors": [
+      "R",
+      "B"
+    ],
+    "size": 52,
+    "letterWeights": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "D": 4,
+      "E": 4,
+      "F": 4,
+      "G": 4,
+      "H": 4,
+      "I": 4,
+      "J": 2,
+      "K": 2,
+      "L": 4,
+      "M": 4,
+      "N": 4,
+      "O": 4,
+      "P": 4,
+      "Q": 1,
+      "R": 4,
+      "S": 4,
+      "T": 4,
+      "U": 4,
+      "V": 3,
+      "W": 3,
+      "X": 1,
+      "Y": 4,
+      "Z": 1
+    },
+    "weightRule": "Each card carries its letter's weight. Deal by weighted sampling without replacement from the 52 cards. Both color copies of a letter share the same weight, so Red/Black Pairs, Flushes and Alternating work unchanged."
+  },
+  "deal": {
+    "handSize": 7,
+    "minVowels": 2,
+    "vowels": "AEIOU",
+    "redealIfBelowMinVowels": true,
+    "maxRedeals": 20,
+    "maxVowels": null,
+    "redealRule": "Redeal the whole hand if it has fewer than minVowels vowels (A, E, I, O, U; Y does not count). maxVowels null means no upper limit; 6-7 vowel hands are under 0.2% of deals."
+  },
+  "round": {
+    "baseTimerSec": 30,
+    "timerLevelAddsSeconds": "level k purchase adds k seconds",
+    "anteBonusSecPerAnte": 5,
+    "startHands": 1,
+    "maxHands": 8,
+    "secondsPerWordModel": 2.6
+  },
+  "dictionary": {
+    "file": "wordlist.txt",
+    "source": "ENABLE public-domain list",
+    "extraOneLetterWords": [
+      "A",
+      "I",
+      "O"
+    ],
+    "minWordLength": 1,
+    "caseInsensitive": true
+  },
+  "letterValues": {
+    "A": 1,
+    "B": 3,
+    "C": 3,
+    "D": 2,
+    "E": 1,
+    "F": 4,
+    "G": 2,
+    "H": 4,
+    "I": 1,
+    "J": 8,
+    "K": 5,
+    "L": 1,
+    "M": 3,
+    "N": 1,
+    "O": 1,
+    "P": 3,
+    "Q": 10,
+    "R": 1,
+    "S": 1,
+    "T": 1,
+    "U": 1,
+    "V": 4,
+    "W": 4,
+    "X": 8,
+    "Y": 4,
+    "Z": 10
+  },
+  "lengthBonusPerLetter": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 4,
+    "5": 7,
+    "6": 11,
+    "7": 16,
+    "8": 22
+  },
+  "scoring": {
+    "addPerLetterPerLevel": 1,
+    "addPerLengthPerLevel": 1,
+    "multPerLetterPerLevel": 0.25,
+    "multPerLengthPerLevel": 0.25,
+    "softExponentStep": 0.05,
+    "softExponentCap": 1.25,
+    "exponentialMode": "soft",
+    "roundDownFinalWordScore": true
+  },
+  "colorBonuses": {
+    "minLengthForFlushOrAlternating": 3,
+    "flush": {
+      "base": 2,
+      "perUpgradeLevel": 0.25,
+      "maxUpgradeLevel": 8
+    },
+    "alternating": {
+      "base": 1.5,
+      "perUpgradeLevel": 0.15,
+      "maxUpgradeLevel": 8
+    },
+    "pair": {
+      "base": 1.5,
+      "stacksWithFlushOrAlternating": true
+    },
+    "twoLetterRule": "none",
+    "autoPickBestColorAssignment": true
+  },
+  "clearBonus": {
+    "fractionOfHandPoints": 0.25,
+    "potUpgradeBonusPerLevel": 0.5
+  },
+  "antes": {
+    "cumulativeTargets": [
+      1650,
+      13200,
+      110000,
+      880000,
+      6600000,
+      55000000,
+      440000000,
+      3300000000
+    ],
+    "scoreMultiplier": [
+      1,
+      1.25,
+      1.5,
+      1.75,
+      2,
+      2.5,
+      3,
+      3.5,
+      4
+    ]
+  },
+  "prestige": {
+    "unlockAfterAnte": 8,
+    "chipsFormula": "floor(sqrt(lifetimePointsThisRun / 1e8))",
+    "bonusPerChip": 0.25,
+    "unlocksExponential": true
+  },
+  "hints": {
+    "steps": [
+      {
+        "level": 1,
+        "wordLength": 4,
+        "letterIndex": 1
+      },
+      {
+        "level": 2,
+        "wordLength": 5,
+        "letterIndex": 1
+      },
+      {
+        "level": 3,
+        "wordLength": 4,
+        "letterIndex": 2
+      },
+      {
+        "level": 4,
+        "wordLength": 6,
+        "letterIndex": 1
+      },
+      {
+        "level": 5,
+        "wordLength": 5,
+        "letterIndex": 2
+      },
+      {
+        "level": 6,
+        "wordLength": 7,
+        "letterIndex": 1
+      },
+      {
+        "level": 7,
+        "wordLength": 6,
+        "letterIndex": 2
+      },
+      {
+        "level": 8,
+        "wordLength": 5,
+        "letterIndex": 3
+      }
+    ],
+    "fallback": "If no unfound word of that length exists, hint the longest unfound word instead.",
+    "speedBonusPerLevel": [
+      0,
+      0.04,
+      0.07,
+      0.1,
+      0.13,
+      0.16,
+      0.18,
+      0.2,
+      0.22
+    ]
+  },
+  "upgrades": {
+    "timer": {
+      "costBase": 44,
+      "costGrowth": 1.6,
+      "maxLevel": 15
+    },
+    "addL": {
+      "costBase": 28,
+      "costGrowth": 1.7,
+      "maxLevel": 60
+    },
+    "addLen": {
+      "costBase": 66,
+      "costGrowth": 1.75,
+      "maxLevel": 60
+    },
+    "mulL": {
+      "costBase": 880,
+      "costGrowth": 2.3,
+      "maxLevel": 40,
+      "unlockAnte": 2
+    },
+    "mulLen": {
+      "costBase": 2200,
+      "costGrowth": 2.4,
+      "maxLevel": 40,
+      "unlockAnte": 3
+    },
+    "hands": {
+      "costs": [
+        440,
+        2200,
+        11000,
+        55000,
+        275000,
+        1320000,
+        6600000
+      ],
+      "maxLevel": 7
+    },
+    "reroll": {
+      "costBase": 110,
+      "costGrowth": 2.5,
+      "maxLevel": 8
+    },
+    "auto1": {
+      "costs": [
+        33,
+        165,
+        660
+      ],
+      "maxLevel": 3
+    },
+    "auto2": {
+      "costBase": 330,
+      "costGrowth": 2.6,
+      "maxLevel": 6
+    },
+    "auto3": {
+      "costBase": 44000,
+      "costGrowth": 3,
+      "maxLevel": 5,
+      "unlockAnte": 3
+    },
+    "auto4": {
+      "costBase": 5500000,
+      "costGrowth": 3.5,
+      "maxLevel": 4,
+      "unlockAnte": 5
+    },
+    "hint": {
+      "costBase": 132,
+      "costGrowth": 2.1,
+      "maxLevel": 8
+    },
+    "pot": {
+      "costBase": 330,
+      "costGrowth": 2.4,
+      "maxLevel": 20
+    },
+    "flushUp": {
+      "costBase": 275,
+      "costGrowth": 2.2,
+      "maxLevel": 8
+    },
+    "altUp": {
+      "costBase": 220,
+      "costGrowth": 2.2,
+      "maxLevel": 8
+    },
+    "expL": {
+      "costBase": 22000000,
+      "costGrowth": 6,
+      "maxLevel": 5,
+      "unlockAfterPrestige": 1
+    },
+    "expN": {
+      "costBase": 33000000,
+      "costGrowth": 6,
+      "maxLevel": 5,
+      "unlockAfterPrestige": 1
+    }
+  },
+  "costFormula": "cost(level) = round(costBase * costGrowth^level), where level is the current level before buying; lists are explicit per-level costs.",
+  "ads": {
+    "platforms": [
+      "ios"
+    ],
+    "provider": "google-admob",
+    "useTestAds": true,
+    "testIds": {
+      "appId": "ca-app-pub-3940256099942544~1458002511",
+      "bannerUnitId": "ca-app-pub-3940256099942544/2435281174",
+      "interstitialUnitId": "ca-app-pub-3940256099942544/4411468910",
+      "rewardedUnitId": "ca-app-pub-3940256099942544/1712485313"
+    },
+    "liveIds": {
+      "appId": "REPLACE_WITH_ADMOB_APP_ID",
+      "bannerUnitId": "REPLACE_WITH_BANNER_UNIT_ID",
+      "interstitialUnitId": "REPLACE_WITH_INTERSTITIAL_UNIT_ID",
+      "rewardedUnitId": "REPLACE_WITH_REWARDED_UNIT_ID"
+    },
+    "placements": {
+      "banner": {
+        "enabled": true,
+        "position": "bottom",
+        "screens": [
+          "shop",
+          "roundSummary"
+        ],
+        "hideDuringActiveGameplay": true
+      },
+      "interstitial": {
+        "enabled": true,
+        "trigger": "afterRoundSummary",
+        "graceRounds": 3,
+        "everyNRounds": 4,
+        "minSecondsBetween": 180,
+        "skipIfRewardedWatchedWithinSec": 180
+      },
+      "rewarded": {
+        "doubleRoundScore": {
+          "enabled": true,
+          "screen": "roundSummary",
+          "multiplier": 2,
+          "cooldownRounds": 2,
+          "maxPerHour": 6
+        },
+        "bonusHandReroll": {
+          "enabled": true,
+          "screen": "gameplayWhenOutOfRerolls",
+          "extraRerolls": 1,
+          "maxPerRound": 1,
+          "pauseTimerDuringAd": true
+        },
+        "scoreBoost": {
+          "enabled": true,
+          "screen": "shop",
+          "multiplier": 1.5,
+          "durationSec": 600,
+          "maxStackSec": 1800
+        }
+      }
+    },
+    "offlineBehavior": "Hide rewarded ad buttons and skip banners/interstitials cleanly; never block gameplay when offline or if an ad fails to load."
+  }
+}

@@ -1,0 +1,466 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0099A87241BA1AC3F198AD08 /* IWPEngine in Frameworks */ = {isa = PBXBuildFile; productRef = FADAE7746DB7BC0364698215 /* IWPEngine */; };
+		0F89FA269A47E7DC57FB4525 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A6733636A5DE9955780075CA /* Assets.xcassets */; };
+		14A1623C8D5CD57D4107A2C5 /* wordlist.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2D9CAB26D3A702E855BF6AE7 /* wordlist.txt */; };
+		16D21CA4FE97543D889B331C /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DC80D51D12CBC9D386AFA17 /* Theme.swift */; };
+		20526C7ABF59FEBDAE34EE84 /* RoundSummarySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A4EB8B1DE226610C1726B91 /* RoundSummarySheet.swift */; };
+		312BE83B3188AC5A35ED078A /* PrestigeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD81F0E266F0830AD1DD823 /* PrestigeView.swift */; };
+		3875CD65EC922B96EBF0EF74 /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62FFE01B0CEE94FC4BD3A468 /* FlowLayout.swift */; };
+		3AF19846A76B3B1AB701C65A /* IWPAdPolicy in Frameworks */ = {isa = PBXBuildFile; productRef = 71E1A5D44457AE83257E5A87 /* IWPAdPolicy */; };
+		3DD7D6607210C66E33E37259 /* AdsCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B190CCD06779238FAD43EAA /* AdsCoordinator.swift */; };
+		53789A4EF2CF285B0742D22B /* GameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138DF5A4D8278E0237B07A50 /* GameStore.swift */; };
+		64AEB5FEBA9C38B85820B00D /* AdManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24DD80D463F4F7C718726700 /* AdManager.swift */; };
+		7F1E04A9EE4F5F3C88DA7802 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F5D1D3F0B8479ACEFE9AF8 /* SettingsView.swift */; };
+		A407F84CD7639168A7C1A91A /* BannerAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAF6BFBF28F8F114A1ED2FC /* BannerAdView.swift */; };
+		BF305A3A594A96CE3712EDB0 /* CardViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE01EA87FD83A5F99D39E0B /* CardViews.swift */; };
+		C5041633823F67BF97B37131 /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAEC697A45062F5D90F990AD /* PlayView.swift */; };
+		C6715FA73869A8D6D82843FC /* balance.json in Resources */ = {isa = PBXBuildFile; fileRef = DE393E8ED09BFE169ED94AE8 /* balance.json */; };
+		D96F0CDA670119C094FD3DC4 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 081160C34CED56807C0655BB /* RootView.swift */; };
+		DB059D00B4D242F11A53E5E2 /* IncrementalWordPokerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 241553B37441691B5BBA9206 /* IncrementalWordPokerApp.swift */; };
+		EAB98F924DEC06E4ED209D66 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 8B22179BF1F743F807B79C54 /* GoogleMobileAds */; };
+		FC7CB7104C7160474C709583 /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB39689F101D8426B3AF3C42 /* ShopView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		081160C34CED56807C0655BB /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		0B190CCD06779238FAD43EAA /* AdsCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsCoordinator.swift; sourceTree = "<group>"; };
+		138DF5A4D8278E0237B07A50 /* GameStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStore.swift; sourceTree = "<group>"; };
+		1DC80D51D12CBC9D386AFA17 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		241553B37441691B5BBA9206 /* IncrementalWordPokerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncrementalWordPokerApp.swift; sourceTree = "<group>"; };
+		24DD80D463F4F7C718726700 /* AdManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdManager.swift; sourceTree = "<group>"; };
+		27F5D1D3F0B8479ACEFE9AF8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2D9CAB26D3A702E855BF6AE7 /* wordlist.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = wordlist.txt; sourceTree = "<group>"; };
+		4A4EB8B1DE226610C1726B91 /* RoundSummarySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundSummarySheet.swift; sourceTree = "<group>"; };
+		5612A9262106F1AE113C2774 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5FE01EA87FD83A5F99D39E0B /* CardViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardViews.swift; sourceTree = "<group>"; };
+		62FFE01B0CEE94FC4BD3A468 /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		98A50C993352CC25A802092B /* IncrementalWordPoker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = IncrementalWordPoker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A6733636A5DE9955780075CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BAEC697A45062F5D90F990AD /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
+		C53EDD90F54F698AC935CE93 /* v2-with-ads */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "v2-with-ads"; path = .; sourceTree = SOURCE_ROOT; };
+		DB39689F101D8426B3AF3C42 /* ShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
+		DE393E8ED09BFE169ED94AE8 /* balance.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = balance.json; sourceTree = "<group>"; };
+		EAD81F0E266F0830AD1DD823 /* PrestigeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrestigeView.swift; sourceTree = "<group>"; };
+		FBAF6BFBF28F8F114A1ED2FC /* BannerAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerAdView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		66C33F46C02E1671F71EB15F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0099A87241BA1AC3F198AD08 /* IWPEngine in Frameworks */,
+				3AF19846A76B3B1AB701C65A /* IWPAdPolicy in Frameworks */,
+				EAB98F924DEC06E4ED209D66 /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		59118E5981045F36E8E4BB49 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DE393E8ED09BFE169ED94AE8 /* balance.json */,
+				2D9CAB26D3A702E855BF6AE7 /* wordlist.txt */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		74236655CEE98D37B7194471 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				C53EDD90F54F698AC935CE93 /* v2-with-ads */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		AB439DDDB324E36793E33F8D /* Ads */ = {
+			isa = PBXGroup;
+			children = (
+				24DD80D463F4F7C718726700 /* AdManager.swift */,
+				0B190CCD06779238FAD43EAA /* AdsCoordinator.swift */,
+				FBAF6BFBF28F8F114A1ED2FC /* BannerAdView.swift */,
+			);
+			path = Ads;
+			sourceTree = "<group>";
+		};
+		AE8AECDE9D9626D41473587A = {
+			isa = PBXGroup;
+			children = (
+				F178A518F5CB4E378ECE7755 /* IncrementalWordPoker */,
+				74236655CEE98D37B7194471 /* Packages */,
+				BEDA6EF5805A2BC1B4363467 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BEDA6EF5805A2BC1B4363467 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				98A50C993352CC25A802092B /* IncrementalWordPoker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F178A518F5CB4E378ECE7755 /* IncrementalWordPoker */ = {
+			isa = PBXGroup;
+			children = (
+				A6733636A5DE9955780075CA /* Assets.xcassets */,
+				138DF5A4D8278E0237B07A50 /* GameStore.swift */,
+				241553B37441691B5BBA9206 /* IncrementalWordPokerApp.swift */,
+				5612A9262106F1AE113C2774 /* Info.plist */,
+				1DC80D51D12CBC9D386AFA17 /* Theme.swift */,
+				AB439DDDB324E36793E33F8D /* Ads */,
+				59118E5981045F36E8E4BB49 /* Resources */,
+				F348959E236232433DF266C9 /* Views */,
+			);
+			path = IncrementalWordPoker;
+			sourceTree = "<group>";
+		};
+		F348959E236232433DF266C9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5FE01EA87FD83A5F99D39E0B /* CardViews.swift */,
+				62FFE01B0CEE94FC4BD3A468 /* FlowLayout.swift */,
+				BAEC697A45062F5D90F990AD /* PlayView.swift */,
+				EAD81F0E266F0830AD1DD823 /* PrestigeView.swift */,
+				081160C34CED56807C0655BB /* RootView.swift */,
+				4A4EB8B1DE226610C1726B91 /* RoundSummarySheet.swift */,
+				27F5D1D3F0B8479ACEFE9AF8 /* SettingsView.swift */,
+				DB39689F101D8426B3AF3C42 /* ShopView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5CCAAC0E9692B2D33716A8FC /* IncrementalWordPoker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9484AB5B8F4E69B574582AF /* Build configuration list for PBXNativeTarget "IncrementalWordPoker" */;
+			buildPhases = (
+				5FA4A28A25648103EE994A6C /* Sources */,
+				BB6F4F7FFB078B35D1592ED5 /* Resources */,
+				66C33F46C02E1671F71EB15F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IncrementalWordPoker;
+			packageProductDependencies = (
+				FADAE7746DB7BC0364698215 /* IWPEngine */,
+				71E1A5D44457AE83257E5A87 /* IWPAdPolicy */,
+				8B22179BF1F743F807B79C54 /* GoogleMobileAds */,
+			);
+			productName = IncrementalWordPoker;
+			productReference = 98A50C993352CC25A802092B /* IncrementalWordPoker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D29635B73B11706527FD38B0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5CCAAC0E9692B2D33716A8FC = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 86F3D65764A0B231E40DF562 /* Build configuration list for PBXProject "IncrementalWordPoker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AE8AECDE9D9626D41473587A;
+			packageReferences = (
+				CD14FBFB59B49B5AEFF4F00A /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+				4F0B1D90400F351251081A24 /* XCLocalSwiftPackageReference "." */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5CCAAC0E9692B2D33716A8FC /* IncrementalWordPoker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BB6F4F7FFB078B35D1592ED5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F89FA269A47E7DC57FB4525 /* Assets.xcassets in Resources */,
+				C6715FA73869A8D6D82843FC /* balance.json in Resources */,
+				14A1623C8D5CD57D4107A2C5 /* wordlist.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5FA4A28A25648103EE994A6C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64AEB5FEBA9C38B85820B00D /* AdManager.swift in Sources */,
+				3DD7D6607210C66E33E37259 /* AdsCoordinator.swift in Sources */,
+				A407F84CD7639168A7C1A91A /* BannerAdView.swift in Sources */,
+				BF305A3A594A96CE3712EDB0 /* CardViews.swift in Sources */,
+				3875CD65EC922B96EBF0EF74 /* FlowLayout.swift in Sources */,
+				53789A4EF2CF285B0742D22B /* GameStore.swift in Sources */,
+				DB059D00B4D242F11A53E5E2 /* IncrementalWordPokerApp.swift in Sources */,
+				C5041633823F67BF97B37131 /* PlayView.swift in Sources */,
+				312BE83B3188AC5A35ED078A /* PrestigeView.swift in Sources */,
+				D96F0CDA670119C094FD3DC4 /* RootView.swift in Sources */,
+				20526C7ABF59FEBDAE34EE84 /* RoundSummarySheet.swift in Sources */,
+				7F1E04A9EE4F5F3C88DA7802 /* SettingsView.swift in Sources */,
+				FC7CB7104C7160474C709583 /* ShopView.swift in Sources */,
+				16D21CA4FE97543D889B331C /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		50212BB5A63A93D8C1575873 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		73EA109F1184BF2805C31A34 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IncrementalWordPoker/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.brandon.incrementalwordpoker;
+				PRODUCT_NAME = IncrementalWordPoker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8C1BAD009385E648F51589D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C05587B3433D681EF7643456 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IncrementalWordPoker/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.brandon.incrementalwordpoker;
+				PRODUCT_NAME = IncrementalWordPoker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		86F3D65764A0B231E40DF562 /* Build configuration list for PBXProject "IncrementalWordPoker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50212BB5A63A93D8C1575873 /* Debug */,
+				8C1BAD009385E648F51589D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F9484AB5B8F4E69B574582AF /* Build configuration list for PBXNativeTarget "IncrementalWordPoker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C05587B3433D681EF7643456 /* Debug */,
+				73EA109F1184BF2805C31A34 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CD14FBFB59B49B5AEFF4F00A /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4F0B1D90400F351251081A24 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		71E1A5D44457AE83257E5A87 /* IWPAdPolicy */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = IWPAdPolicy;
+		};
+		8B22179BF1F743F807B79C54 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CD14FBFB59B49B5AEFF4F00A /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		FADAE7746DB7BC0364698215 /* IWPEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = IWPEngine;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D29635B73B11706527FD38B0 /* Project object */;
+}

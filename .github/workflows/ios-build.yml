@@ -1,0 +1,77 @@
+name: iOS Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    name: ${{ matrix.project }}
+    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - project: v1-ad-free
+            ipa: IncrementalWordPoker-v1-AdFree.ipa
+            artifact: IncrementalWordPoker-v1-AdFree-ipa
+          - project: v2-with-ads
+            ipa: IncrementalWordPoker-v2-WithAds.ipa
+            artifact: IncrementalWordPoker-v2-WithAds-ipa
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select latest stable Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Run unit tests
+        working-directory: ${{ matrix.project }}
+        run: swift test
+
+      - name: Resolve Swift packages
+        working-directory: ${{ matrix.project }}
+        run: xcodebuild -resolvePackageDependencies -project IncrementalWordPoker.xcodeproj -scheme IncrementalWordPoker
+
+      - name: Build unsigned Release iOS device app
+        working-directory: ${{ matrix.project }}
+        run: |
+          xcodebuild build \
+            -project IncrementalWordPoker.xcodeproj \
+            -scheme IncrementalWordPoker \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package sideloadable IPA
+        working-directory: ${{ matrix.project }}
+        run: |
+          set -euo pipefail
+          APP_PATH="DerivedData/Build/Products/Release-iphoneos/IncrementalWordPoker.app"
+          if [ ! -d "$APP_PATH" ]; then
+            echo "Built app not found at $APP_PATH"
+            find DerivedData -name "IncrementalWordPoker.app" -type d || true
+            exit 1
+          fi
+          rm -rf Payload "${{ matrix.ipa }}"
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -qry "${{ matrix.ipa }}" Payload
+          echo "Packaged ${{ matrix.ipa }}"
+          ls -lh "${{ matrix.ipa }}"
+          unzip -l "${{ matrix.ipa }}" | head -n 20
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: ${{ matrix.project }}/${{ matrix.ipa }}
+          if-no-files-found: error
